@@ -12,3 +12,11 @@ progressive delivery, and agentic infrastructure operations.
 - Prometheus, Grafana
 - MCP, Python SDK
 - Locust, Trivy
+
+## Project Goals
+
+- Build and deploy ML prediction services.
+- Monitor model performance and data drift.
+- Implement progressive model deployments.
+- Automate infrastructure operations using MCP.
+- Monitor system health through Prometheus and Grafana.
