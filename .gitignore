@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.joblib
+data/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.env
